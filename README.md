@@ -2,7 +2,7 @@
 <p><b>Website for the true Warrior</b>, build through sacrifice, dedication, and lots of learning process.</p>
 
 ### The Building Stack
-<p>This website was build using PHP and MySQL stack using MVC Principles and a simple HTML, CSS, JS (intentionally), to showcase my learning process, sacrifice & Dedication Hardwork Portfolio before learning Laravel, ReactJS.</p>
+<p>This website was build using PHP and MySQL stack using MVC Principles and a simple HTML, CSS, JS (intentionally), to showcase my learning process, sacrifice & Dedication Hardwork Portfolio before learning Laravel, ReactJS, and so on.</p>
 
 ### Principles for Dojo 
 <p>Feel free to use my source code to build the Dojo Site you wish for, always keep in mind to make modifications of yours before deploy to your host.<br>
